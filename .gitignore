@@ -1,0 +1,16 @@
+# Local runtime and private files
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+*.key
+*.pem
+*.log
+*.sqlite*
+*.db
+*.db-*
+data/
+saves/
+private/
+node_modules/
